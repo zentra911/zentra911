@@ -342,7 +342,7 @@
     <rect x="306" y="346" width="200" height="214" rx="28" fill="#FFF1F0"/>
     <rect x="306" y="346" width="200" height="214" rx="28" fill="none" stroke="#FF8A95" stroke-opacity=".16"/>
     <text x="334" y="400" font-size="20" font-weight="600" fill="#3A0712">Age</text>
-    <text x="332" y="524" font-size="112" font-weight="900" fill="#B3122E">17</text>
+    <text x="332" y="524" font-size="112" font-weight="900" fill="#B3122E"><></text>
   </g>
 
   <!-- ===== Terminal ===== -->
@@ -374,7 +374,7 @@
     <rect x="0" y="576" width="600" height="240" rx="28" fill="none" stroke="#FF8A95" stroke-opacity=".16"/>
     <text x="34" y="648" font-size="48" font-weight="900" fill="#1C070B">Computer Engineer</text>
     <text x="34" y="702" font-size="46" font-weight="400" fill="#B3122E" class="serif">from Iraq.</text>
-    <text x="34" y="758" font-size="19" font-weight="400" fill="#3A0712">A 17-year-old from Iraq and a computer engineer,</text>
+    <text x="34" y="758" font-size="19" font-weight="400" fill="#3A0712">A man from Iraq and a computer engineer,</text>
     <text x="34" y="784" font-size="19" font-weight="400" fill="#3A0712">all written in VSCodium.</text>
   </g>
 
